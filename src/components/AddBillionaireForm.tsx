@@ -52,8 +52,9 @@ export function AddBillionaireForm({ onAdd, nextRank, onClose }: AddBillionaireF
         </div>
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="mb-1 block text-sm font-medium text-gray-700">Name *</label>
+            <label htmlFor="add-name" className="mb-1 block text-sm font-medium text-gray-700">Name *</label>
             <input
+              id="add-name"
               type="text"
               value={name}
               onChange={(e) => setName(e.target.value)}
@@ -63,8 +64,9 @@ export function AddBillionaireForm({ onAdd, nextRank, onClose }: AddBillionaireF
           </div>
           <div className="grid grid-cols-2 gap-4">
             <div>
-              <label className="mb-1 block text-sm font-medium text-gray-700">Net Worth (Billion $) *</label>
+              <label htmlFor="add-networth" className="mb-1 block text-sm font-medium text-gray-700">Net Worth (Billion $) *</label>
               <input
+                id="add-networth"
                 type="number"
                 step="0.1"
                 min="1"
@@ -75,8 +77,9 @@ export function AddBillionaireForm({ onAdd, nextRank, onClose }: AddBillionaireF
               />
             </div>
             <div>
-              <label className="mb-1 block text-sm font-medium text-gray-700">Age</label>
+              <label htmlFor="add-age" className="mb-1 block text-sm font-medium text-gray-700">Age</label>
               <input
+                id="add-age"
                 type="number"
                 min="1"
                 max="120"
@@ -87,8 +90,9 @@ export function AddBillionaireForm({ onAdd, nextRank, onClose }: AddBillionaireF
             </div>
           </div>
           <div>
-            <label className="mb-1 block text-sm font-medium text-gray-700">Country/Territory</label>
+            <label htmlFor="add-country" className="mb-1 block text-sm font-medium text-gray-700">Country/Territory</label>
             <input
+              id="add-country"
               type="text"
               value={country}
               onChange={(e) => setCountry(e.target.value)}
@@ -97,8 +101,9 @@ export function AddBillionaireForm({ onAdd, nextRank, onClose }: AddBillionaireF
             />
           </div>
           <div>
-            <label className="mb-1 block text-sm font-medium text-gray-700">Source</label>
+            <label htmlFor="add-source" className="mb-1 block text-sm font-medium text-gray-700">Source</label>
             <input
+              id="add-source"
               type="text"
               value={source}
               onChange={(e) => setSource(e.target.value)}
@@ -107,8 +112,9 @@ export function AddBillionaireForm({ onAdd, nextRank, onClose }: AddBillionaireF
             />
           </div>
           <div>
-            <label className="mb-1 block text-sm font-medium text-gray-700">Industry</label>
+            <label htmlFor="add-industry" className="mb-1 block text-sm font-medium text-gray-700">Industry</label>
             <input
+              id="add-industry"
               type="text"
               value={industry}
               onChange={(e) => setIndustry(e.target.value)}
@@ -117,8 +123,9 @@ export function AddBillionaireForm({ onAdd, nextRank, onClose }: AddBillionaireF
             />
           </div>
           <div>
-            <label className="mb-1 block text-sm font-medium text-gray-700">Gender</label>
+            <label htmlFor="add-gender" className="mb-1 block text-sm font-medium text-gray-700">Gender</label>
             <select
+              id="add-gender"
               value={gender}
               onChange={(e) => setGender(e.target.value as "M" | "F")}
               className="w-full rounded border border-gray-300 px-3 py-2 text-sm"
