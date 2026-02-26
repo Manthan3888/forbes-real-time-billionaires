@@ -24,7 +24,6 @@ export function AddBillionaireForm({ onAdd, nextRank, onClose }: AddBillionaireF
     const nw = Number.parseFloat(netWorth);
     if (Number.isNaN(nw) || nw <= 0) return;
     onAdd({
-      rank: nextRank,
       name: name.trim(),
       netWorth: nw,
       age: age.trim() ? Number.parseInt(age, 10) || null : null,

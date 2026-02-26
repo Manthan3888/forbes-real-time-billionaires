@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Real-Time Billionaires | Forbes",
-  description: "Real-time ranking of the world's billionaires",
+  title: "Forbes | Billionaires & Market Cap",
+  description: "Real-time billionaires ranking and largest companies by market capitalization",
 };
 
 export default function RootLayout({

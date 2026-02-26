@@ -4,6 +4,9 @@ export function TopLinks() {
       <a href="/" className="text-gray-700 underline hover:text-black">
         2025 List
       </a>
+      <a href="/market-cap" className="text-gray-700 underline hover:text-black">
+        Market Cap
+      </a>
       <a href="#" className="text-gray-700 underline hover:text-black">
         Request Spreadsheet
       </a>
